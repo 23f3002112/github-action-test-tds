@@ -15,5 +15,5 @@ jobs:
       - name: 23f3002112@ds.study.iitm.ac.in
         run: echo "Hello, world!"
 
-      - name: Done
-        run: echo "Action completed"
+      - name: Finished
+        run: echo "Done"
